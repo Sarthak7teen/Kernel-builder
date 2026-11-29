@@ -14,7 +14,7 @@ on:
       KERNEL_TREE_BRANCH:
         description: 'Kernel Tree Branch'
         required: true
-        default: 'bpf'
+        default: 'munch-bpf'
       CODENAME:
         description: 'Phone Codename'
         default: 'munch'
